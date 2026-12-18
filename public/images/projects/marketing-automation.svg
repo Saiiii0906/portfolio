@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" fill="none">
+  <rect width="800" height="400" fill="#090a0c"/>
+  <rect x="24" y="20" width="752" height="360" rx="8" fill="#0f1114" stroke="#ffffff" stroke-opacity="0.09"/>
+  <rect x="24" y="20" width="752" height="34" rx="8" fill="#14171b"/>
+  <rect x="24" y="46" width="752" height="8" fill="#14171b"/>
+  <line x1="24" y1="54" x2="776" y2="54" stroke="#ffffff" stroke-opacity="0.07"/>
+  <circle cx="44" cy="37" r="4.5" fill="#ffffff" fill-opacity="0.18"/>
+  <circle cx="60" cy="37" r="4.5" fill="#ffffff" fill-opacity="0.18"/>
+  <circle cx="76" cy="37" r="4.5" fill="#ffffff" fill-opacity="0.18"/>
+  <rect x="255" y="28" width="290" height="18" rx="4" fill="#090a0c" stroke="#ffffff" stroke-opacity="0.06"/>
+  <text x="400" y="40" text-anchor="middle" fill="#98a096" font-family="ui-monospace, Menlo, monospace" font-size="10">n8n / workflows / ai-outreach-engine</text>
+
+  <!-- Subtle Canvas Dots -->
+  <text x="48" y="88" fill="#fde047" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1">N8N AUTOMATION CANVAS — HUMAN-IN-THE-LOOP</text>
+
+  <!-- Workflow Connectors -->
+  <path d="M180 185 H225 M365 185 H410 M550 185 H595" stroke="#a3e635" stroke-opacity="0.55" stroke-width="2"/>
+  <path d="M480 220 V275 H595" stroke="#fde047" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 5"/>
+
+  <!-- Node 1 -->
+  <rect x="48" y="148" width="132" height="74" rx="6" fill="#121518" stroke="#ffffff" stroke-opacity="0.12"/>
+  <rect x="48" y="148" width="132" height="6" rx="3" fill="#a3e635"/>
+  <text x="114" y="180" text-anchor="middle" fill="#f6f7f2" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Prospects</text>
+  <text x="114" y="200" text-anchor="middle" fill="#98a096" font-family="ui-monospace, monospace" font-size="9">Google Sheets</text>
+
+  <!-- Node 2 -->
+  <rect x="225" y="148" width="140" height="74" rx="6" fill="#121518" stroke="#a3e635" stroke-opacity="0.45"/>
+  <rect x="225" y="148" width="140" height="6" rx="3" fill="#fde047"/>
+  <text x="295" y="180" text-anchor="middle" fill="#f6f7f2" font-family="system-ui, sans-serif" font-size="12" font-weight="600">AI Qualify</text>
+  <text x="295" y="200" text-anchor="middle" fill="#98a096" font-family="ui-monospace, monospace" font-size="9">Gemini / Qwen3 8B</text>
+
+  <!-- Node 3 -->
+  <rect x="410" y="148" width="140" height="74" rx="6" fill="#151912" stroke="#a3e635" stroke-opacity="0.65"/>
+  <rect x="410" y="148" width="140" height="6" rx="3" fill="#a3e635"/>
+  <text x="480" y="180" text-anchor="middle" fill="#f6f7f2" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Approval Gate</text>
+  <text x="480" y="200" text-anchor="middle" fill="#a3e635" font-family="ui-monospace, monospace" font-size="9">Manual Review</text>
+
+  <!-- Node 4 (Outreach) -->
+  <rect x="595" y="148" width="155" height="74" rx="6" fill="#121518" stroke="#ffffff" stroke-opacity="0.12"/>
+  <rect x="595" y="148" width="155" height="6" rx="3" fill="#a3e635"/>
+  <text x="672" y="180" text-anchor="middle" fill="#f6f7f2" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Send Outreach</text>
+  <text x="672" y="200" text-anchor="middle" fill="#98a096" font-family="ui-monospace, monospace" font-size="9">Gmail Execution</text>
+
+  <!-- Node 5 (Reply Intel) -->
+  <rect x="595" y="248" width="155" height="62" rx="6" fill="#121518" stroke="#fde047" stroke-opacity="0.4"/>
+  <text x="672" y="276" text-anchor="middle" fill="#fde047" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Reply Classifier</text>
+  <text x="672" y="294" text-anchor="middle" fill="#98a096" font-family="ui-monospace, monospace" font-size="9">Inbound Intelligence</text>
+
+  <text x="48" y="352" fill="#5a6158" font-family="ui-monospace, monospace" font-size="10">HYBRID LLM • OLLAMA LOCAL + GEMINI CLOUD • ZERO UNAPPROVED SENDS</text>
+</svg>

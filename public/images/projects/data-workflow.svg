@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" fill="none">
+  <rect width="800" height="400" fill="#090a0c"/>
+  <rect x="24" y="20" width="752" height="360" rx="8" fill="#0f1114" stroke="#ffffff" stroke-opacity="0.09"/>
+  <rect x="24" y="20" width="752" height="34" rx="8" fill="#14171b"/>
+  <rect x="24" y="46" width="752" height="8" fill="#14171b"/>
+  <line x1="24" y1="54" x2="776" y2="54" stroke="#ffffff" stroke-opacity="0.07"/>
+  <circle cx="44" cy="37" r="4.5" fill="#ffffff" fill-opacity="0.18"/>
+  <circle cx="60" cy="37" r="4.5" fill="#ffffff" fill-opacity="0.18"/>
+  <circle cx="76" cy="37" r="4.5" fill="#ffffff" fill-opacity="0.18"/>
+  <rect x="255" y="28" width="290" height="18" rx="4" fill="#090a0c" stroke="#ffffff" stroke-opacity="0.06"/>
+  <text x="400" y="40" text-anchor="middle" fill="#98a096" font-family="ui-monospace, Menlo, monospace" font-size="10">airflow / dags / daily_ecommerce_sales</text>
+
+  <!-- Status Header -->
+  <text x="48" y="88" fill="#a3e635" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1">APACHE AIRFLOW 3.0.0 — DAG GRAPH</text>
+  <rect x="618" y="72" width="134" height="22" rx="4" fill="#a3e635" fill-opacity="0.14" stroke="#a3e635" stroke-opacity="0.35"/>
+  <text x="685" y="87" text-anchor="middle" fill="#a3e635" font-family="ui-monospace, monospace" font-size="10">CRON: 0 9 * * *</text>
+
+  <!-- DAG Edges -->
+  <path d="M210 142 H290 L325 215 H360" stroke="#a3e635" stroke-opacity="0.45" stroke-width="2"/>
+  <path d="M210 215 H360" stroke="#a3e635" stroke-opacity="0.45" stroke-width="2"/>
+  <path d="M210 288 H290 L325 215" stroke="#fde047" stroke-opacity="0.45" stroke-width="2"/>
+  <path d="M510 215 H570" stroke="#a3e635" stroke-opacity="0.55" stroke-width="2"/>
+  <path d="M570 215 L600 165 H620" stroke="#a3e635" stroke-opacity="0.55" stroke-width="2"/>
+  <path d="M570 215 L600 265 H620" stroke="#fde047" stroke-opacity="0.55" stroke-width="2"/>
+
+  <!-- Left Source Nodes -->
+  <rect x="48" y="118" width="162" height="48" rx="5" fill="#121518" stroke="#a3e635" stroke-opacity="0.4"/>
+  <circle cx="64" cy="142" r="4" fill="#a3e635"/>
+  <text x="76" y="139" fill="#f6f7f2" font-family="ui-monospace, monospace" font-size="11" font-weight="600">extract_customers</text>
+  <text x="76" y="155" fill="#98a096" font-family="ui-monospace, monospace" font-size="9">PostgreSQL DB</text>
+
+  <rect x="48" y="191" width="162" height="48" rx="5" fill="#121518" stroke="#a3e635" stroke-opacity="0.4"/>
+  <circle cx="64" cy="215" r="4" fill="#a3e635"/>
+  <text x="76" y="212" fill="#f6f7f2" font-family="ui-monospace, monospace" font-size="11" font-weight="600">extract_orders</text>
+  <text x="76" y="228" fill="#98a096" font-family="ui-monospace, monospace" font-size="9">Order Ledger DB</text>
+
+  <rect x="48" y="264" width="162" height="48" rx="5" fill="#121518" stroke="#fde047" stroke-opacity="0.4"/>
+  <circle cx="64" cy="288" r="4" fill="#fde047"/>
+  <text x="76" y="285" fill="#f6f7f2" font-family="ui-monospace, monospace" font-size="11" font-weight="600">fetch_payments</text>
+  <text x="76" y="301" fill="#98a096" font-family="ui-monospace, monospace" font-size="9">Payment REST API</text>
+
+  <!-- Center Transform Node -->
+  <rect x="360" y="185" width="150" height="60" rx="5" fill="#151912" stroke="#a3e635" stroke-opacity="0.65"/>
+  <text x="435" y="211" text-anchor="middle" fill="#a3e635" font-family="ui-monospace, monospace" font-size="11" font-weight="bold">transform_sales</text>
+  <text x="435" y="229" text-anchor="middle" fill="#98a096" font-family="ui-monospace, monospace" font-size="9">Pandas • Clean • Join</text>
+
+  <!-- Right Output Nodes -->
+  <rect x="620" y="140" width="134" height="48" rx="5" fill="#121518" stroke="#a3e635" stroke-opacity="0.45"/>
+  <text x="687" y="161" text-anchor="middle" fill="#f6f7f2" font-family="ui-monospace, monospace" font-size="11" font-weight="600">google_sheets</text>
+  <text x="687" y="177" text-anchor="middle" fill="#a3e635" font-family="ui-monospace, monospace" font-size="9">SUCCESS</text>
+
+  <rect x="620" y="240" width="134" height="48" rx="5" fill="#121518" stroke="#fde047" stroke-opacity="0.45"/>
+  <text x="687" y="261" text-anchor="middle" fill="#f6f7f2" font-family="ui-monospace, monospace" font-size="11" font-weight="600">email_csv_report</text>
+  <text x="687" y="277" text-anchor="middle" fill="#fde047" font-family="ui-monospace, monospace" font-size="9">DELIVERED</text>
+
+  <!-- Footer -->
+  <text x="48" y="352" fill="#5a6158" font-family="ui-monospace, monospace" font-size="10">DOCKERIZED WORKER • LAST RUN: 09:00 AM • 6/6 TASKS PASSED</text>
+</svg>

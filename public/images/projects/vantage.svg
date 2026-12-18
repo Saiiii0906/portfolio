@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" fill="none">
+  <rect width="800" height="400" fill="#090a0c"/>
+  <rect x="24" y="20" width="752" height="360" rx="8" fill="#0f1114" stroke="#ffffff" stroke-opacity="0.09"/>
+  <rect x="24" y="20" width="752" height="34" rx="8" fill="#14171b"/>
+  <rect x="24" y="46" width="752" height="8" fill="#14171b"/>
+  <line x1="24" y1="54" x2="776" y2="54" stroke="#ffffff" stroke-opacity="0.07"/>
+  <circle cx="44" cy="37" r="4.5" fill="#ffffff" fill-opacity="0.18"/>
+  <circle cx="60" cy="37" r="4.5" fill="#ffffff" fill-opacity="0.18"/>
+  <circle cx="76" cy="37" r="4.5" fill="#ffffff" fill-opacity="0.18"/>
+  <rect x="270" y="28" width="260" height="18" rx="4" fill="#090a0c" stroke="#ffffff" stroke-opacity="0.06"/>
+  <text x="400" y="40" text-anchor="middle" fill="#98a096" font-family="ui-monospace, Menlo, monospace" font-size="10">vantage / hotspot-spatial-map</text>
+
+  <!-- Left Spatial Corridor Map -->
+  <rect x="42" y="72" width="440" height="290" rx="6" fill="#0b0c0e" stroke="#ffffff" stroke-opacity="0.07"/>
+  <!-- Road Grid Lines -->
+  <path d="M60 120 H460 M60 190 H460 M60 270 H460 M130 90 V340 M245 90 V340 M365 90 V340" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+  <path d="M75 320 L195 215 L310 175 L445 105" stroke="#a3e635" stroke-opacity="0.35" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M90 125 L245 190 L410 305" stroke="#fde047" stroke-opacity="0.25" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Hotspot Clusters -->
+  <circle cx="195" cy="215" r="28" fill="#fde047" fill-opacity="0.12" stroke="#fde047" stroke-opacity="0.45"/>
+  <circle cx="195" cy="215" r="7" fill="#fde047"/>
+  <circle cx="310" cy="175" r="22" fill="#a3e635" fill-opacity="0.14" stroke="#a3e635" stroke-opacity="0.5"/>
+  <circle cx="310" cy="175" r="6" fill="#a3e635"/>
+  <circle cx="245" cy="190" r="16" fill="#fde047" fill-opacity="0.12"/>
+  <circle cx="245" cy="190" r="4.5" fill="#fde047"/>
+
+  <rect x="58" y="88" width="160" height="24" rx="4" fill="#14171b" stroke="#ffffff" stroke-opacity="0.08"/>
+  <circle cx="72" cy="100" r="3.5" fill="#a3e635"/>
+  <text x="84" y="104" fill="#f6f7f2" font-family="ui-monospace, monospace" font-size="10">CORRIDOR CLUSTER #04</text>
+
+  <!-- Right Analytics Panel -->
+  <rect x="500" y="72" width="258" height="290" rx="6" fill="#0b0c0e" stroke="#ffffff" stroke-opacity="0.07"/>
+  <text x="520" y="100" fill="#fde047" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.2">SEVERITY PREDICTION</text>
+  <text x="520" y="130" fill="#f6f7f2" font-family="system-ui, sans-serif" font-size="22" font-weight="700">High Risk Zone</text>
+  <text x="520" y="148" fill="#98a096" font-family="ui-monospace, monospace" font-size="10">Intersection NH-44 • Sector 7</text>
+
+  <line x1="520" y1="166" x2="738" y2="166" stroke="#ffffff" stroke-opacity="0.07"/>
+
+  <!-- Bar Chart -->
+  <text x="520" y="192" fill="#98a096" font-family="ui-monospace, monospace" font-size="10">SEVERE</text>
+  <rect x="585" y="182" width="153" height="10" rx="2" fill="#171a1d"/>
+  <rect x="585" y="182" width="112" height="10" rx="2" fill="#fde047"/>
+
+  <text x="520" y="220" fill="#98a096" font-family="ui-monospace, monospace" font-size="10">MODERATE</text>
+  <rect x="585" y="210" width="153" height="10" rx="2" fill="#171a1d"/>
+  <rect x="585" y="210" width="132" height="10" rx="2" fill="#a3e635"/>
+
+  <text x="520" y="248" fill="#98a096" font-family="ui-monospace, monospace" font-size="10">MINOR</text>
+  <rect x="585" y="238" width="153" height="10" rx="2" fill="#171a1d"/>
+  <rect x="585" y="238" width="76" height="10" rx="2" fill="#98a096"/>
+
+  <!-- Telemetry Box -->
+  <rect x="520" y="274" width="218" height="68" rx="4" fill="#121518" stroke="#ffffff" stroke-opacity="0.06"/>
+  <text x="534" y="296" fill="#a3e635" font-family="ui-monospace, monospace" font-size="10">FASTAPI INFERENCE</text>
+  <text x="534" y="316" fill="#f6f7f2" font-family="ui-monospace, monospace" font-size="11">Model: RandomForest + LLM</text>
+  <text x="534" y="332" fill="#5a6158" font-family="ui-monospace, monospace" font-size="10">GCP Compute • Status OK</text>
+</svg>
