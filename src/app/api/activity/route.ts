@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 import { fetchGitHubActivity } from '@/lib/activity/github';
 import { fetchLeetCodeActivity } from '@/lib/activity/leetcode';
 
+export const dynamic = 'force-static';
 export const revalidate = 3600; // Cache on server for 1 hour
 
 export async function GET() {
